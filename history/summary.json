@@ -401,16 +401,16 @@
     "url": "mx.tryton.org",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "down",
-    "uptime": "99.17%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "79.31%",
-    "uptimeMonth": "86.39%",
-    "uptimeYear": "98.74%",
+    "status": "up",
+    "uptime": "99.14%",
+    "uptimeDay": "66.02%",
+    "uptimeWeek": "74.46%",
+    "uptimeMonth": "86.13%",
+    "uptimeYear": "98.65%",
     "time": 115,
-    "timeDay": 146,
-    "timeWeek": 123,
-    "timeMonth": 121,
+    "timeDay": 124,
+    "timeWeek": 121,
+    "timeMonth": 120,
     "timeYear": 116,
     "dailyMinutesDown": {
       "2026-11-02": 589,
@@ -427,7 +427,7 @@
       "2026-12-03": 665,
       "2026-12-02": 1002,
       "2026-12-04": 418,
-      "2026-12-05": 1
+      "2026-12-05": 489
     }
   },
   {
@@ -456,7 +456,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/foundation.tryton.org.ico",
     "slug": "foundation-s-tryton",
     "status": "up",
-    "uptime": "91.22%",
+    "uptime": "91.23%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.30%",
