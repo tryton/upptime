@@ -58,7 +58,7 @@
     "timeDay": 1555,
     "timeWeek": 1379,
     "timeMonth": 1353,
-    "timeYear": 1506,
+    "timeYear": 1507,
     "dailyMinutesDown": {
       "2025-12-24": 86,
       "2026-02-08": 69,
@@ -262,7 +262,7 @@
     "timeDay": 853,
     "timeWeek": 714,
     "timeMonth": 898,
-    "timeYear": 1378,
+    "timeYear": 1379,
     "dailyMinutesDown": {
       "2025-12-24": 86,
       "2026-02-01": 126,
@@ -348,7 +348,7 @@
     "timeDay": 1181,
     "timeWeek": 1055,
     "timeMonth": 1071,
-    "timeYear": 985,
+    "timeYear": 986,
     "dailyMinutesDown": {
       "2026-11-15": 309
     }
@@ -401,9 +401,9 @@
     "url": "mx.tryton.org",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.14%",
-    "uptimeDay": "66.02%",
+    "uptimeDay": "65.98%",
     "uptimeWeek": "74.46%",
     "uptimeMonth": "86.13%",
     "uptimeYear": "98.65%",
@@ -427,7 +427,8 @@
       "2026-12-03": 665,
       "2026-12-02": 1002,
       "2026-12-04": 418,
-      "2026-12-05": 489
+      "2026-12-05": 489,
+      "2026-12-06": 1
     }
   },
   {
