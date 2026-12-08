@@ -12,7 +12,7 @@
     "uptimeYear": "99.93%",
     "time": 1014,
     "timeDay": 1036,
-    "timeWeek": 838,
+    "timeWeek": 830,
     "timeMonth": 923,
     "timeYear": 1002,
     "dailyMinutesDown": {
@@ -33,7 +33,7 @@
     "uptimeYear": "99.81%",
     "time": 529,
     "timeDay": 486,
-    "timeWeek": 335,
+    "timeWeek": 333,
     "timeMonth": 440,
     "timeYear": 521,
     "dailyMinutesDown": {
@@ -56,7 +56,7 @@
     "uptimeYear": "98.93%",
     "time": 1536,
     "timeDay": 1834,
-    "timeWeek": 1320,
+    "timeWeek": 1364,
     "timeMonth": 1356,
     "timeYear": 1505,
     "dailyMinutesDown": {
@@ -112,14 +112,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/demo8.2.tryton.org.ico",
     "slug": "demo-8-2",
     "status": "up",
-    "uptime": "99.41%",
+    "uptime": "99.42%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.93%",
-    "uptimeYear": "99.41%",
+    "uptimeYear": "99.42%",
     "time": 478,
     "timeDay": 571,
-    "timeWeek": 429,
+    "timeWeek": 445,
     "timeMonth": 471,
     "timeYear": 478,
     "dailyMinutesDown": {
@@ -142,7 +142,7 @@
     "uptimeYear": "99.03%",
     "time": 1774,
     "timeDay": 718,
-    "timeWeek": 649,
+    "timeWeek": 653,
     "timeMonth": 855,
     "timeYear": 1774,
     "dailyMinutesDown": {
@@ -195,7 +195,7 @@
     "uptimeYear": "99.48%",
     "time": 1133,
     "timeDay": 945,
-    "timeWeek": 757,
+    "timeWeek": 769,
     "timeMonth": 883,
     "timeYear": 1133,
     "dailyMinutesDown": {
@@ -260,7 +260,7 @@
     "uptimeYear": "99.60%",
     "time": 1224,
     "timeDay": 770,
-    "timeWeek": 676,
+    "timeWeek": 700,
     "timeMonth": 861,
     "timeYear": 1376,
     "dailyMinutesDown": {
@@ -313,7 +313,7 @@
     "uptimeYear": "98.39%",
     "time": 1402,
     "timeDay": 856,
-    "timeWeek": 743,
+    "timeWeek": 762,
     "timeMonth": 773,
     "timeYear": 1027,
     "dailyMinutesDown": {
@@ -346,7 +346,7 @@
     "uptimeYear": "99.94%",
     "time": 963,
     "timeDay": 1408,
-    "timeWeek": 1037,
+    "timeWeek": 1052,
     "timeMonth": 1069,
     "timeYear": 988,
     "dailyMinutesDown": {
@@ -366,7 +366,7 @@
     "uptimeYear": "99.94%",
     "time": 114,
     "timeDay": 156,
-    "timeWeek": 114,
+    "timeWeek": 116,
     "timeMonth": 121,
     "timeYear": 116,
     "dailyMinutesDown": {
@@ -386,7 +386,7 @@
     "uptimeYear": "99.98%",
     "time": 116,
     "timeDay": 155,
-    "timeWeek": 115,
+    "timeWeek": 116,
     "timeMonth": 122,
     "timeYear": 117,
     "dailyMinutesDown": {
@@ -401,16 +401,16 @@
     "url": "mx.tryton.org",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "down",
-    "uptime": "99.07%",
-    "uptimeDay": "96.29%",
-    "uptimeWeek": "64.04%",
-    "uptimeMonth": "83.73%",
-    "uptimeYear": "98.45%",
+    "status": "up",
+    "uptime": "99.03%",
+    "uptimeDay": "50.97%",
+    "uptimeWeek": "57.57%",
+    "uptimeMonth": "82.24%",
+    "uptimeYear": "98.33%",
     "time": 115,
-    "timeDay": 0,
-    "timeWeek": 114,
-    "timeMonth": 120,
+    "timeDay": 146,
+    "timeWeek": 119,
+    "timeMonth": 121,
     "timeYear": 116,
     "dailyMinutesDown": {
       "2026-11-02": 589,
@@ -429,7 +429,7 @@
       "2026-12-04": 418,
       "2026-12-05": 489,
       "2026-12-06": 997,
-      "2026-12-08": 53
+      "2026-12-08": 706
     }
   },
   {
@@ -445,7 +445,7 @@
     "uptimeYear": "99.94%",
     "time": 115,
     "timeDay": 155,
-    "timeWeek": 114,
+    "timeWeek": 116,
     "timeMonth": 121,
     "timeYear": 117,
     "dailyMinutesDown": {
@@ -465,7 +465,7 @@
     "uptimeYear": "74.51%",
     "time": 985,
     "timeDay": 687,
-    "timeWeek": 585,
+    "timeWeek": 601,
     "timeMonth": 739,
     "timeYear": 977,
     "dailyMinutesDown": {
